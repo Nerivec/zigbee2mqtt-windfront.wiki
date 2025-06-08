@@ -1,4 +1,4 @@
-# Latest updates
+# Getting the latest updates
 
 Using `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch-to-dev-branch.html
 
