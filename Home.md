@@ -2,9 +2,9 @@
 
 Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch-to-dev-branch.html
 
-# Updating zigbee2mqtt-windfront version in your current Zigbee2MQTT version
+## Updating zigbee2mqtt-windfront version in your current Zigbee2MQTT version
 
-## Baremetal
+### Baremetal
 
 Inside your Zigbee2MQTT installation folder:
 
@@ -12,7 +12,7 @@ Inside your Zigbee2MQTT installation folder:
 pnpm update zigbee2mqtt-windfront --no-optional
 ```
 
-## Container
+### Container
 
 Example with Docker:
 
