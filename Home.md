@@ -2,7 +2,7 @@
 
 Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch-to-dev-branch.html
 
-## Updating zigbee2mqtt-windfront version in your current Zigbee2MQTT version
+## Updating version in your current Zigbee2MQTT version
 
 ### Baremetal
 
