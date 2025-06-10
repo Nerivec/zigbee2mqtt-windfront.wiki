@@ -28,3 +28,59 @@ docker restart CONTAINER_ID
 Note: the pnpm version should be the same as used by Zigbee2MQTT:
 - current release: https://github.com/Koenkk/zigbee2mqtt/blob/master/package.json#L7
 - current dev branch: https://github.com/Koenkk/zigbee2mqtt/blob/dev/package.json#L7
+
+# [Experimental] Standalone serving (with multi-Zigbee2MQTT support)
+
+You can run WindFront in a separate instance (independently of Zigbee2MQTT).
+This allows you to control the serving in more details and you can also use the same interface for multiple Zigbee2MQTT instances (switch available in the nav bar).
+
+> [!IMPORTANT]
+> [Frontend](https://www.zigbee2mqtt.io/guide/configuration/frontend.html) needs to be enabled in the targeted Zigbee2MQTT instances.
+
+## Docker
+
+The container is based on `nginx:alpine-slim`.
+
+### Configure environment variables
+
+Make sure to configure [`docker-compose.yml`](https://github.com/Nerivec/zigbee2mqtt-windfront/blob/main/docker-compose.yml) to fit your needs.
+
+- `Z2M_API_URLS` allows to specify the addresses of the Zigbee2MQTT instances that will be available to pick from (comma-separated values, no space, first is default). Example: `Z2M_API_URLS=one.local:8080/api,two.local:8080/api`
+- `Z2M_API_NAMES` will label the corresponding URLs (if not supplied, labels will be URLs)
+
+```sh
+docker compose up -d zigbee2mqtt-windfront
+```
+
+WindFront should now be accessible at whatever location you configured (default: `localhost:80`).
+
+### Updating
+
+```sh
+docker compose pull zigbee2mqtt-windfront
+docker compose up -d zigbee2mqtt-windfront
+```
+
+## Baremetal
+
+Environment variables are the same as the Docker setup, except with `VITE_` prefix: `VITE_Z2M_API_URLS`, `VITE_Z2M_API_NAMES`.
+
+```sh
+git clone --depth 1 https://github.com/Nerivec/zigbee2mqtt-windfront/
+npm ci
+# example: VITE_Z2M_API_URLS=localhost:5173/api,localhost:8080/api VITE_Z2M_API_NAMES=one,two npm run build
+<ENVS> npm run build
+```
+
+> [!TIP]
+> You can pass the argument `-b v0.0.0` to `git clone` to get a specific version (see: https://github.com/Nerivec/zigbee2mqtt-windfront/tags)
+
+The content of the `dist` folder that will be created can then be served by your favorite software (nginx, etc.).
+
+### Updating
+
+```sh
+git pull
+npm ci
+<ENVS> npm run build
+```
