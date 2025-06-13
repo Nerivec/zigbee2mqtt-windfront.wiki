@@ -6,11 +6,14 @@ Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch
 
 ### Baremetal
 
-Inside your Zigbee2MQTT installation folder:
+Stop Zigbee2MQTT.
 
+Inside your Zigbee2MQTT installation folder:
 ```bash
 pnpm update zigbee2mqtt-windfront --no-optional
 ```
+
+Start Zigbee2MQTT again.
 
 ### Container
 
