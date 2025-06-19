@@ -4,6 +4,10 @@ Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch
 
 ## Using your current Zigbee2MQTT version
 
+> [!CAUTION]
+> Some updates will require a minimum version (commit) of Zigbee2MQTT to work properly. This is usually the case when a new feature is introduced.
+> See the [Zigbee2MQTT dev branch changelog](https://gist.github.com/Koenkk/bfd4c3d1725a2cccacc11d6ba51008ba).
+
 ### Baremetal
 
 Stop Zigbee2MQTT.
