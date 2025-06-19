@@ -8,6 +8,9 @@ Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch
 > Some updates will require a minimum version (commit) of Zigbee2MQTT to work properly. This is usually the case when a new feature is introduced.
 > See the [Zigbee2MQTT dev branch changelog](https://gist.github.com/Koenkk/bfd4c3d1725a2cccacc11d6ba51008ba).
 
+> [!TIP]
+> You can install any specific WindFront version using the format `pnpm i zigbee2mqtt-windfront@x.y.z`, example: `pnpm i zigbee2mqtt-windfront@1.0.6`
+
 ### Baremetal
 
 Stop Zigbee2MQTT.
