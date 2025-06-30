@@ -39,7 +39,7 @@ Note: the pnpm version should be the same as used by Zigbee2MQTT:
 - current release: https://github.com/Koenkk/zigbee2mqtt/blob/master/package.json#L7
 - current dev branch: https://github.com/Koenkk/zigbee2mqtt/blob/dev/package.json#L7
 
-# [Experimental] Standalone serving (with multi-Zigbee2MQTT support)
+# Standalone serving (with multi-Zigbee2MQTT support)
 
 You can run WindFront in a separate instance (independently of Zigbee2MQTT).
 This allows you to control the serving in more details and you can also use the same interface for multiple Zigbee2MQTT instances (switch available in the nav bar).
