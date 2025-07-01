@@ -5,11 +5,11 @@ Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch
 ## Using your current Zigbee2MQTT version
 
 > [!CAUTION]
-> Some updates will require a minimum version (commit) of Zigbee2MQTT to work properly. This is usually the case when a new feature is introduced.
+> Some updates will require a minimum version (commit) of Zigbee2MQTT to work properly. This is usually the case when a new feature is introduced and changes are needed in the frontend.
 > See the [Zigbee2MQTT dev branch changelog](https://gist.github.com/Koenkk/bfd4c3d1725a2cccacc11d6ba51008ba).
 
 > [!TIP]
-> You can install any specific WindFront version using the format `pnpm i zigbee2mqtt-windfront@x.y.z`, example: `pnpm i zigbee2mqtt-windfront@1.0.6`
+> You can install a specific WindFront version using the format `pnpm i zigbee2mqtt-windfront@x.y.z`, example: `pnpm i zigbee2mqtt-windfront@1.0.6`
 
 ### Baremetal
 
@@ -29,7 +29,7 @@ Example with Docker:
 ```bash
 docker exec -it CONTAINER_ID sh
 apk add npm
-npm install -g pnpm@10.4.1
+npm install -g pnpm@10.12.1
 /usr/local/bin/pnpm update zigbee2mqtt-windfront --no-optional
 exit
 docker restart CONTAINER_ID
@@ -46,6 +46,13 @@ This allows you to control the serving in more details and you can also use the 
 
 > [!IMPORTANT]
 > [Frontend](https://www.zigbee2mqtt.io/guide/configuration/frontend.html) needs to be enabled in the targeted Zigbee2MQTT instances.
+
+> [!CAUTION]
+> Some updates will require a minimum version (commit) of Zigbee2MQTT to work properly. This is usually the case when a new feature is introduced and changes are needed in the frontend.
+> See the [Zigbee2MQTT dev branch changelog](https://gist.github.com/Koenkk/bfd4c3d1725a2cccacc11d6ba51008ba).
+
+> [!TIP]
+> You can install a specific WindFront version using the release tags. For containers: https://github.com/Nerivec/zigbee2mqtt-windfront/pkgs/container/zigbee2mqtt-windfront/versions?filters%5Bversion_type%5D=tagged and for baremetal: https://github.com/Nerivec/zigbee2mqtt-windfront/tags
 
 ## Docker
 
