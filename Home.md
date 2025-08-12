@@ -74,6 +74,9 @@ docker compose up -d zigbee2mqtt-windfront
 
 WindFront should now be accessible at whatever location you configured (default: `localhost:80`).
 
+> [!IMPORTANT]
+> Always provide API URLs without protocol: `<hostOrIP>:<port></pathIfAny>/api`
+
 ### Updating
 
 ```sh
