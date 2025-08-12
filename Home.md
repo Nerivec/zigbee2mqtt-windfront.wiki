@@ -87,7 +87,7 @@ An add-on is available: https://github.com/Nerivec/ha-zigbee2mqtt-windfront
 
 > [!TIP]
 > If wanting to include a Zigbee2MQTT add-on instance from the same Home Assistant machine, be sure to get the correct ingress URL used by Home Assistant.
-> You should be able to get it by simply copying the URL of any of the WindFront navbar buttons (right click > copy link), and replacing the end part, the button-specific location (e.g. `/#/devices`), with `/api`.
+> You should be able to get it by simply copying the URL of any of the WindFront navbar buttons (right click > copy link), and replacing the end part, the button-specific location (e.g. `/#/devices`), with `/api`. NOTE: this will depend on your setup, you may have to find the IP, port and ingress path differently.
 
 ## Baremetal
 
