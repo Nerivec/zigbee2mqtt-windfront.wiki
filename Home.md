@@ -60,6 +60,8 @@ https://github.com/Nerivec/zigbee2mqtt-windfront/pkgs/container/zigbee2mqtt-wind
 
 The container is based on `nginx:alpine-slim`.
 
+Two tags are available `latest` (last released version) and `edge` (development version), along with version-specific tags (see link above).
+
 ### Configure environment variables
 
 Make sure to configure [`docker-compose.yml`](https://github.com/Nerivec/zigbee2mqtt-windfront/blob/main/docker-compose.yml) to fit your needs (or using whatever system you use to start the Docker container).
@@ -90,6 +92,9 @@ An add-on is available: https://github.com/Nerivec/ha-zigbee2mqtt-windfront
 
 > [!TIP]
 > If wanting to include a Zigbee2MQTT add-on instance from the same Home Assistant machine, be sure to get the correct ingress URL used by Home Assistant. This will depend on your setup, you will have to find the IP, port and ingress path accordingly.
+
+> [!TIP]
+> An `edge` version is available to test the latest unreleased changes.
 
 ## Baremetal
 
