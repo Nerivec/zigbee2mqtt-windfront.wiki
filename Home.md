@@ -91,7 +91,9 @@ docker compose up -d zigbee2mqtt-windfront
 An add-on is available: https://github.com/Nerivec/ha-zigbee2mqtt-windfront
 
 > [!TIP]
-> If wanting to include a Zigbee2MQTT add-on instance from the same Home Assistant machine, be sure to get the correct ingress URL used by Home Assistant. This will depend on your setup, you will have to find the IP, port and ingress path accordingly.
+> If wanting to include a Zigbee2MQTT add-on instance from within the same Home Assistant machine use the following URL (based on which add-on you use):
+> - `45df7312-zigbee2mqtt:8099/api`
+> - `45df7312-zigbee2mqtt-edge:8099/api`
 
 > [!TIP]
 > An `edge` version is available to test the latest unreleased changes.
