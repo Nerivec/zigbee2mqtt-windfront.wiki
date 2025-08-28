@@ -92,8 +92,11 @@ An add-on is available: https://github.com/Nerivec/ha-zigbee2mqtt-windfront
 
 > [!TIP]
 > If wanting to include a Zigbee2MQTT add-on instance from within the same Home Assistant machine use the following URL (based on which add-on you use):
-> - `45df7312-zigbee2mqtt:8099/api`
-> - `45df7312-zigbee2mqtt-edge:8099/api`
+> - `45df7312-zigbee2mqtt:8099/api` => for use with Zigbee2MQTT release add-on
+> - `45df7312-zigbee2mqtt-edge:8099/api` => for use with Zigbee2MQTT `edge` add-on
+> - if using a custom Zigbee2MQTT repository, you will have to use whatever that add-on has for hostname (hostnames are statically assigned based on the repository of the add-on), see screenshot below.
+
+![z2m-hostname](https://github.com/user-attachments/assets/7fd0055a-b4b2-4a2e-b3da-8bdb345b0145)
 
 > [!TIP]
 > An `edge` version is available to test the latest unreleased changes.
