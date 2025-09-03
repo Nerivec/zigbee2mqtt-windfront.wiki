@@ -42,7 +42,7 @@ Note: the pnpm version should be the same as used by Zigbee2MQTT:
 # Standalone serving (with multi-Zigbee2MQTT support)
 
 You can run WindFront in a separate instance (independently of Zigbee2MQTT).
-This allows you to control the serving in more details and you can also use the same interface for multiple Zigbee2MQTT instances (switch available in the nav bar).
+This allows you to control the serving in more details and you can also use the same interface for multiple Zigbee2MQTT instances.
 
 > [!IMPORTANT]
 > [Frontend](https://www.zigbee2mqtt.io/guide/configuration/frontend.html) needs to be enabled in the targeted Zigbee2MQTT instances.
