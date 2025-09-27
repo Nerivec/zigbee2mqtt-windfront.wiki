@@ -1,8 +1,8 @@
-# Getting the latest updates
+## Getting the latest updates
 
 Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch-to-dev-branch.html
 
-## Using your current Zigbee2MQTT version
+### Using your current Zigbee2MQTT version
 
 > [!CAUTION]
 > Some updates will require a minimum version (commit) of Zigbee2MQTT to work properly. This is usually the case when a new feature is introduced and changes are needed in the frontend.
@@ -11,7 +11,7 @@ Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch
 > [!TIP]
 > You can install a specific WindFront version using the format `pnpm i zigbee2mqtt-windfront@x.y.z`, example: `pnpm i zigbee2mqtt-windfront@1.0.6`
 
-### Baremetal
+#### Baremetal
 
 Stop Zigbee2MQTT.
 
@@ -22,7 +22,7 @@ pnpm update zigbee2mqtt-windfront --no-optional
 
 Start Zigbee2MQTT again.
 
-### Container
+#### Container
 
 Example with Docker:
 
