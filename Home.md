@@ -1,3 +1,58 @@
+## Tips & Tricks
+
+### Frontend settings
+
+These settings are used in WindFront to alter the behavior of the frontend in your browser. For e.g. changing the displayed columns for a table.
+Some settings are abstracted away in various pages (e.g. searches), and others are on the dedicated "Frontend settings" page.
+
+They are stored in your browser's local storage. They will remain in effect as long as you don't clear the cache (exception: private windows, since they keep no cache).
+
+### Permit join
+
+In order to join a device to a network, you have to open the network via "Permit join". You can do this on the entire network (default), or on a specific router using the arrow next to the "Permit join" button.
+
+### Searching
+
+The search field atop most page provides a quick way to filter out items based on whatever data is available on said page.
+
+#### Advanced search
+
+The advanced search drawer provides a way to target a specific field to search.
+
+You can combine searched fields to refine a search.
+
+Search fields placeholders will also show ranges (e.g. LQI), or "all values" (e.g. all feature types) for current dataset. This can give a quick overview of the dataset (e.g. using LQI and last seen ranges to gauge the state of the network).
+
+Searches are saved _per page_ in your browser's local storage. You can navigate away and back, and your searches will return. This also allows you to keep some searches "indefinitely", in case that's the way you prefer seeing a page (e.g. hiding offline devices).
+
+### Sorting tables
+
+Successive clicks on a column header allows to sort the column in ascending or descending order, or reset sorting back to default.
+
+#### Multi-sorting
+
+You can hold <kbd>Shift</kbd> while clicking on a column header to sort multiple columns of the same table.
+
+### Alerts
+
+#### Notifications drawer
+
+The notifications drawer provides a curated list of recently received messages (subset of the Logs page) for quick review. It can also be cleared independently.
+
+Whenever an error-level message is present in the drawer, the icon in the top bar will show a bouncing red dot next to it.
+
+Whenever a previous configuration change requires a restart of Zigbee2MQTT, the icon in the top bar will show a bouncing dot next to it. A button to restart Zigbee2MQTT will also be present in the drawer.
+
+The "server" icon in the drawer also shows the color-coded status of the WebSocket (the connection from the frontend to Zigbee2MQTT).
+
+#### Toasts
+
+Toasts are messages that appear at the bottom of the screen when you receive feedback from Zigbee2MQTT after you executed an action.
+
+### Languages
+
+A language marked `AI` means its translations were AI-generated. [Contribute](https://github.com/Nerivec/zigbee2mqtt-windfront/issues/199)
+
 ## Getting the latest updates
 
 Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch-to-dev-branch.html
