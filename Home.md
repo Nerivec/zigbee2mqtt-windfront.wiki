@@ -49,6 +49,10 @@ The "server" icon in the drawer also shows the color-coded status of the WebSock
 
 Toasts are messages that appear at the bottom of the screen when you receive feedback from Zigbee2MQTT after you executed an action.
 
+### Network map display
+
+Right-clicking on a node in the map will open up a small card with details and links for that node.
+
 ### Languages
 
 A language marked `AI` means its translations were AI-generated. [Contribute](https://github.com/Nerivec/zigbee2mqtt-windfront/issues/199)
