@@ -29,6 +29,7 @@ Make sure to configure [`docker-compose.yml`](https://github.com/Nerivec/zigbee2
 - `Z2M_API_URLS` allows to specify the addresses of the Zigbee2MQTT instances that will be available to pick from (comma-separated values, no space, first is default). Example: `Z2M_API_URLS=one.local:8080/api,two.local:8080/api`
 - `Z2M_API_NAMES` will label the corresponding URLs (if not supplied, labels will be URLs)
 - `USE_PROXY=true` if you need tunneling support
+- `NGINX_ENTRYPOINT_LOCAL_RESOLVERS=true` allows determining resolver automatically (from `resolv.conf`) instead of using the default Docker DNS (e.g. use with kubernetes)
 
 ```sh
 docker compose up -d zigbee2mqtt-windfront
