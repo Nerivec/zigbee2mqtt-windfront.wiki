@@ -62,6 +62,13 @@ Toasts are messages that appear at the bottom of the screen when you receive fee
 
 Right-clicking on a node in the map will open up a small card with details and links for that node.
 
+`radialOut2d` layout will usually give a better output for large networks. Example:
+<img height="700" alt="network-map" src="https://github.com/user-attachments/assets/4921b645-c62e-4904-ac7e-350700b00fd1" />
+
+`force`-type layouts will cluster parents/children, which may prove useful in some cases.
+
+`3d`-type layouts will require more power, they may not work well on lower-end mobiles. Use left mouse button to orbit, right mouse button to pan. In this mode, if also clustered, clusters are 2d, hence provide a "tunnel"-like vision of devices from front/back point of view.
+
 ### Languages
 
 A language marked `AI` means its translations were AI-generated. [Contribute](https://github.com/Nerivec/zigbee2mqtt-windfront/issues/199)
