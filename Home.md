@@ -1,4 +1,13 @@
+## Demo
+
+https://nerivec.github.io/zigbee2mqtt-windfront/
+
 ## Tips & Tricks
+
+### Device cards & tiles
+
+Cards and tiles get a border according to their device's status.
+Red = offline, dotted orange = disabled (device and/or availability)
 
 ### Frontend settings
 
