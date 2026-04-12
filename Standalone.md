@@ -69,6 +69,10 @@ If using a custom Zigbee2MQTT repository, you will have to use whatever that add
 
 ## Baremetal
 
+A prebuilt archive is available with each [release](https://github.com/Nerivec/zigbee2mqtt-windfront/releases). Copying the extracted content to the served folder of Nginx, Apache, etc., is all that is required (along with setting the same environment variables as in Docker).
+
+### Custom build
+
 Environment variables are the same as the Docker setup, except with `VITE_` prefix: `VITE_Z2M_API_URLS`, `VITE_Z2M_API_NAMES`.
 
 ```sh
@@ -83,7 +87,7 @@ npm ci
 
 The content of the `dist` folder that will be created can then be served by your favorite software (nginx, etc.).
 
-### Updating
+#### Updating
 
 ```sh
 git pull
