@@ -1,30 +1,30 @@
-## Demo
+# Demo
 
 https://nerivec.github.io/zigbee2mqtt-windfront/
 
-## Tips & Tricks
+# Tips & Tricks
 
-### Device cards & tiles
+## Device cards & tiles
 
 Cards and tiles get a border according to their device's status.
 Red = offline, dotted orange = disabled (device and/or availability)
 
-### Frontend settings
+## Frontend settings
 
 These settings are used in WindFront to alter the behavior of the frontend in your browser. For e.g. changing the displayed columns for a table.
 Some settings are abstracted away in various pages (e.g. searches), and others are on the dedicated "Frontend settings" page.
 
 They are stored in your browser's local storage. They will remain in effect as long as you don't clear the cache (exception: private windows, since they keep no cache).
 
-### Permit join
+## Permit join
 
 In order to join a device to a network, you have to open the network via "Permit join". You can do this on the entire network (default), or on a specific router using the arrow next to the "Permit join" button.
 
-### Searching
+## Searching
 
 The search field atop most page provides a quick way to filter out items based on whatever data is available on said page.
 
-#### Advanced search
+### Advanced search
 
 The advanced search drawer provides a way to target a specific field to search.
 
@@ -34,17 +34,17 @@ Search fields placeholders will also show ranges (e.g. LQI), or "all values" (e.
 
 Searches are saved _per page_ in your browser's local storage. You can navigate away and back, and your searches will return. This also allows you to keep some searches "indefinitely", in case that's the way you prefer seeing a page (e.g. hiding offline devices).
 
-### Sorting tables
+## Sorting tables
 
 Successive clicks on a column header allows to sort the column in ascending or descending order, or reset sorting back to default.
 
-#### Multi-sorting
+### Multi-sorting
 
 You can hold <kbd>Shift</kbd> while clicking on a column header to sort multiple columns of the same table.
 
-### Alerts
+## Alerts
 
-#### Notifications drawer
+### Notifications drawer
 
 The notifications drawer provides a curated list of recently received messages (subset of the Logs page) for quick review. It can also be cleared independently.
 
@@ -54,11 +54,23 @@ Whenever a previous configuration change requires a restart of Zigbee2MQTT, the 
 
 The "server" icon in the drawer also shows the color-coded status of the WebSocket (the connection from the frontend to Zigbee2MQTT).
 
-#### Toasts
+### Toasts
 
 Toasts are messages that appear at the bottom of the screen when you receive feedback from Zigbee2MQTT after you executed an action.
 
-### Network map display
+## Network map display
+
+An arrow represent a relationship as reported by a device.
+The direction of arrows indicates "of", e.g. a green arrow pointing from A to B indicates A is child of B.
+
+> [!IMPORTANT]
+> Zigbee relationships are not always strictly what you'd expect from their "common definition", here's an example (from the specification):
+> > After joining is complete, a joining or rejoining router device will no longer have a parent child relationship with the device it has joined or rejoined to; rather, both devices will have a ‘relationship’ of 'sibling'.
+
+Showing all sibling relationships results in noisy, unusable graphs; a simple filter is applied to show only relevant ones (highest rated, to mirror the likely shape of the real network at generation time).
+
+> [!IMPORTANT]
+> The entire graph is only as reliable as the data reported by each device. Unfortunately, lots of devices are not that reliable on that, so, for e.g., it is common for relationships to be mislabeled, connections to be outdated, etc..
 
 Right-clicking on a node in the map will open up a small card with details and links for that node.
 
@@ -69,15 +81,15 @@ Right-clicking on a node in the map will open up a small card with details and l
 
 `3d`-type layouts will require more power, they may not work well on lower-end mobiles. Use left mouse button to orbit, right mouse button to pan. In this mode, if also clustered, clusters are 2d, hence provide a "tunnel"-like vision of devices from front/back point of view.
 
-### Languages
+## Languages
 
 A language marked `AI` means its translations were AI-generated. [Contribute](https://github.com/Nerivec/zigbee2mqtt-windfront/issues/199)
 
-## Getting the latest updates
+# Getting the latest updates
 
 Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch-to-dev-branch.html
 
-### Using your current Zigbee2MQTT version
+## Using your current Zigbee2MQTT version
 
 > [!CAUTION]
 > Some updates will require a minimum version (commit) of Zigbee2MQTT to work properly. This is usually the case when a new feature is introduced and changes are needed in the frontend.
@@ -86,7 +98,7 @@ Use `dev` branch of Zigbee2MQTT: https://www.zigbee2mqtt.io/advanced/more/switch
 > [!TIP]
 > You can install a specific WindFront version using the format `pnpm i zigbee2mqtt-windfront@x.y.z`, example: `pnpm i zigbee2mqtt-windfront@1.0.6`
 
-#### Baremetal
+### Baremetal
 
 Stop Zigbee2MQTT.
 
@@ -97,7 +109,7 @@ pnpm update zigbee2mqtt-windfront --no-optional
 
 Start Zigbee2MQTT again.
 
-#### Container
+### Container
 
 Example with Docker:
 
